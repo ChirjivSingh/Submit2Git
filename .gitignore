@@ -1,0 +1,2 @@
+# Keep local GitHub OAuth Client ID out of version control
+config.js
